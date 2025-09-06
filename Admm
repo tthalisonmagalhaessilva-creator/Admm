@@ -1,0 +1,56 @@
+-- GUI Admin - Delta compatível
+-- Freeze, Unfreeze, Kick, Jail, Unjail e Atualizar Lista com emojis
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+-- Criar GUI
+local gui = Instance.new("ScreenGui", game.CoreGui)
+gui.Name = "AdminPanel"
+-- Frame principal
+local frame = Instance.new("Frame", gui)
+frame.Size = UDim2.new(0, 300, 0, 550)
+frame.Position = UDim2.new(0.3, 0, 0.2, 0)
+frame.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+frame.Active = true
+frame.Draggable = true
+-- Título fixo
+local title = Instance.new("TextLabel", frame)
+title.Size = UDim2.new(1, 0, 0, 40)
+title.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+title.Text = "👹 Painel ADM"
+title.TextColor3 = Color3.fromRGB(255,255,255)
+title.Font = Enum.Font.SourceSansBold
+title.TextSize = 20
+-- Lista de jogadores
+local playerList = Instance.new("TextButton", frame)
+playerList.Size = UDim2.new(1, -20, 0, 30)
+playerList.Position = UDim2.new(0, 10, 0, 50)
+playerList.BackgroundColor3 = Color3.fromRGB(70,70,70)
+playerList.Text = "🎯 Selecionar Jogador"
+playerList.TextColor3 = Color3.new(1,1,1)
+local selecionado = nil
+-- Botões com emojis
+local freezeBtn = Instance.new("TextButton", frame)
+freezeBtn.Size = UDim2.new(1, -20, 0, 40)
+freezeBtn.Position = UDim2.new(0, 10, 0, 100)
+freezeBtn.BackgroundColor3 = Color3.fromRGB(0,150,255)
+freezeBtn.Text = "❄️Freeze"
+freezeBtn.TextColor3 = Color3.new(1,1,1)
+local unfreezeBtn = Instance.new("TextButton", frame)
+unfreezeBtn.Size = UDim2.new(1, -20, 0, 40)
+unfreezeBtn.Position = UDim2.new(0, 10, 0, 150)
+unfreezeBtn.BackgroundColor3 = Color3.fromRGB(0,200,100)
+unfreezeBtn.Text = "🔥 Unfreeze"
+unfreezeBtn.TextColor3 = Color3.new(1,1,1)
+local kickBtn = Instance.new("TextButton", frame)
+kickBtn.Size = UDim2.new(1, -20, 0, 40)
+kickBtn.Position = UDim2.new(0, 10, 0, 200)
+kickBtn.BackgroundColor3 = Color3.fromRGB(200,0,0)
+kickBtn.Text = "☠️Kick"
+kickBtn.TextColor3 = Color3.new(1,1,1)
+local jailBtn = Instance.new("TextButton", frame)
+jailBtn.Size = UDim2.new(1, -20, 0, 40)
+jailBtn.Position = UDim2.new(0, 10, 0, 250)
+jailBtn.BackgroundColor3 = Color3.fromRGB(150,0,200)
+jailBtn.Text = "🪤 Jail"
+jailBtn.TextColor3 = Color3.new(1,1,1)
+loc
